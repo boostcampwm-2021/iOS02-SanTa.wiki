@@ -1,5 +1,4 @@
 # 규칙
-## 그라운드 룰
 - [그라운드 룰]()
 - [컨벤션](https://github.com/boostcampwm-2021/iOS02/wiki/%EA%B7%9C%EC%B9%99)
 
