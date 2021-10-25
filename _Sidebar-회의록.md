@@ -1,5 +1,5 @@
 # 규칙
-- [규칙]()
+- [규칙](https://github.com/boostcampwm-2021/iOS02/wiki/%EA%B7%9C%EC%B9%99)
 
 # 회의록
 
