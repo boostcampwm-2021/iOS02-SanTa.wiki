@@ -1,3 +1,6 @@
+# 규칙
+- [규칙]()
+
 # 회의록
 
 - [2021-10-25(월)](https://github.com/boostcampwm-2021/iOS02/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-2021-10-25(%EC%9D%BC))
