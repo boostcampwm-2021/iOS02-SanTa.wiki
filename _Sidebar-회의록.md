@@ -1,13 +1,28 @@
-## 규칙
+## 🌱 기획
+- [기획서]()
+- [백로그]()
+
+## 📚 규칙
 - [그라운드 룰](https://github.com/boostcampwm-2021/iOS02/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 - [컨벤션](https://github.com/boostcampwm-2021/iOS02/wiki/%EA%B7%9C%EC%B9%99)
 
-## 회의록
+## 💻 기술
+
+## 🎥 기록
+
+<details>
+    <summary> 회의록 </summary>
 
 - [2021-10-25(월)](https://github.com/boostcampwm-2021/iOS02/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-2021-10-25(%EC%9D%BC))
+</details>
 
-## 스크럼
+<details>
+    <summary> 스크럼 </summary>
 
 - [2021-10-26(화)](https://github.com/boostcampwm-2021/iOS02-SanTa/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-2021-10-26(%ED%99%94))
+</details>
 
-## 회고록
+<details>
+    <summary> 회고록 </summary>
+
+</details>
