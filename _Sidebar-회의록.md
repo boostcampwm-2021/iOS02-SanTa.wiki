@@ -8,4 +8,6 @@
 
 ## 스크럼
 
+- [2021-10-26(화)](https://github.com/boostcampwm-2021/iOS02-SanTa/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-2021-10-26(%ED%99%94))
+
 ## 회고록
