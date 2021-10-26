@@ -17,8 +17,9 @@
     <summary> 회의록 </summary>
 
 - [2021-10-25(월)](https://github.com/boostcampwm-2021/iOS02/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-2021-10-25(%EC%9D%BC))
-</details>
 - [2021-10-26(화)](https://github.com/boostcampwm-2021/iOS02-SanTa/wiki/_Sidebar-%ED%9A%8C%EC%9D%98%EB%A1%9D/_edit)
+
+</details>
 
 <details>
     <summary> 스크럼 </summary>
