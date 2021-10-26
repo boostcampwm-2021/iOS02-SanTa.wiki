@@ -1,6 +1,6 @@
 ## 🌱 기획
 - [기획서](https://github.com/boostcampwm-2021/iOS02-SanTa/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D%EC%84%9C)
-- [기능 정의서]()
+- [기능 정의서](https://docs.google.com/spreadsheets/d/1knT2-uQZDPz_AqpKvzfX5WR0OSWgWKeMTkDxKiYlCSQ/edit#gid=0)
 - [백로그]()
 
 ## 📚 규칙
