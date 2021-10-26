@@ -7,6 +7,8 @@
 - [컨벤션](https://github.com/boostcampwm-2021/iOS02/wiki/%EA%B7%9C%EC%B9%99)
 
 ## 💻 기술
+- [학습]()
+- [트러블 슈팅]()
 
 ## 🎥 기록
 
