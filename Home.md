@@ -45,8 +45,4 @@
 |[21]()|[22]()|[23]()|[24]()|[25]()|[26]()|[27]()|
 |[28]()|[29]()|[30]()|[1]()|[2]()|[3]()|[4]()|
 
-
-||[25](https://github.com/boostcampwm-2021/iOS02-SanTa/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-2021-10-25(%EC%9D%BC))
-)|[26](https://github.com/boostcampwm-2021/iOS02-SanTa/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-2021-10-26(%ED%99%94))|[27](https://github.com/boostcampwm-2021/iOS02-SanTa/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-2021-10-27(%EC%88%98)
-)|[28]()|[29]()|[30]()|
 <br/>
