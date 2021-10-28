@@ -1,11 +1,11 @@
 # 🏔거리둔조🎅🏻
 **거리둔조의 산타 Wiki입니다.**
 
-## 팀 원 🧗🏻
-
-|S009|S026|S030|S035|
+## 🧑🏻‍💻 개발자
+|S009 | S026 | S030 | S035 |
 |:-:|:-:|:-:|:-:|
-|김민창|신재웅|오창민|윤지원|
+|<img width=120 src="https://i.imgur.com/dmEpnrI.jpg">|<img width=120 src="https://i.imgur.com/U79BYAq.jpg">|<img width=120 src="https://i.imgur.com/Zef44i8.png">|<img width=120 src="https://i.imgur.com/7mh5hDa.png">|
+|[김민창](https://github.com/MINRYUL)|[신재웅](https://github.com/sustainable-git)|[오창민](https://github.com/lou0124)|[윤지원](https://github.com/yjwyjwyjw)|
 
 
 ## 🧚🏻‍♀️ 스크럼
