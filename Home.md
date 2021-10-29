@@ -25,7 +25,7 @@
 
 |일|월|화|수|목|금|토|회고|
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-||[25](https://github.com/boostcampwm-2021/iOS02-SanTa/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-2021-10-26(%ED%99%94))|[26](https://github.com/boostcampwm-2021/iOS02-SanTa/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-2021-10-27(%EC%88%98))|[27](https://github.com/boostcampwm-2021/iOS02-SanTa/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-2021-10-28(%EB%AA%A9))|[28]()|[29]()|[30]()|[회고]()|
+||[25](https://github.com/boostcampwm-2021/iOS02-SanTa/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-2021-10-26(%ED%99%94))|[26](https://github.com/boostcampwm-2021/iOS02-SanTa/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-2021-10-27(%EC%88%98))|[27](https://github.com/boostcampwm-2021/iOS02-SanTa/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-2021-10-28(%EB%AA%A9))|[28]()|[29]()|[30]()|[회고](https://github.com/boostcampwm-2021/iOS02-SanTa/wiki/2021-10%EC%9B%94-29%EC%9D%BC(%EA%B8%88)-%ED%9A%8C%EA%B3%A0)|
 |[31]()|[1]()|[2]()|[3]()|[4]()|[5]()|[6]()|[회고]()|
 |[7]()|[8]()|[9]()|[10]()|[11]()|[12]()|[13]()|[회고]()|
 |[14]()|[15]()|[16]()|[17]()|[18]()|[19]()|[20]()|[회고]()|
