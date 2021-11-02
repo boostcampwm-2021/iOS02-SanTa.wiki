@@ -9,6 +9,7 @@
 
 ## 💻 기술
 - [학습]()
+- [GeoCoding]()
 - [트러블 슈팅](https://github.com/boostcampwm-2021/iOS02-SanTa/wiki/트러블-슈팅)
 
 ## 🎥 기록
