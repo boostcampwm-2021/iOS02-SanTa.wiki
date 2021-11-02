@@ -45,7 +45,7 @@ struct MountainInfo: Codable {
 다음으로는 구글 GeoCoding API에서 반환하는 객체를 맵핑 할 객체도 필요했다. 이 역시 QuickType으로 간편하게 만들 수 있었다. 여기에서 위도와 경도값만을 사용 할 것이다.
 
 ```swift
-truct GeoCodeDTO: Codable {
+struct GeoCodeDTO: Codable {
     let results: [Result]
     let status: String
     
