@@ -9,7 +9,7 @@
 
 ## 💻 기술
 - [학습]()
-- [GeoCoding]()
+- [GeoCoding](https://github.com/boostcampwm-2021/iOS02-SanTa/wiki/Google-GeoCoding을-이용하여-산-이름으로-(위도,경도)-찾기)
 - [트러블 슈팅](https://github.com/boostcampwm-2021/iOS02-SanTa/wiki/트러블-슈팅)
 
 ## 🎥 기록
