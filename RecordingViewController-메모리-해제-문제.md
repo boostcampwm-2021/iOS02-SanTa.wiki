@@ -39,7 +39,7 @@
 
 ### 추측3
 [deinit 문제 참고 링크](https://niffic.se/2018/07/deinit-crashes-when-dispatchqueue-is-inactive-or-suspended/)
-- 구글링을 하던 도중 해당 링크를 발견함. deinit시에 DispatchQueue가 해당 인스턴스와 관련있을 때 크래쉬가 발생할 수도 있다는 이야기.
+- 구글링을 하던 도중 해당 링크를 발견함. deinit시에 DispatchQueue가 활성화 되어 있고 메모리를 해제하려는 인스턴스가 그것을 가지고 있을 때 크래쉬가 발생할 수도 있다는 이야기.
 - 해당 인스턴스는 측정을 표시하는 ViewController이기 때문에 Timer를 사용한다. 따라서 Timer가 제대로 해제되지 않는다면 문제가 발생할 수 있겠다고 생각됨.
     - 실제로 코드에는 Timer를 Cancel 처리하는 부분이 주석처리 되어 있었음.
 
