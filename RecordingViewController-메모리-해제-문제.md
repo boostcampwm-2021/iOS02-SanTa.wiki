@@ -56,7 +56,7 @@
 
 <br/>
 
-- timer를 nil로 바꾸는 코드에서 똑같은 크래쉬 발생.
+- timer를 nil로 바꾸는 코드에서 똑같은 크래쉬 발생. (왜?????)
 
 ![](https://i.imgur.com/dYV4DbN.png)
 
