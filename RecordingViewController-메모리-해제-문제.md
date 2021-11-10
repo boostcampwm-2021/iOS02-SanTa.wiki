@@ -24,9 +24,10 @@
 <br/>
 
 ### 추측1: Coordinator 문제인가??
-- Coordinator에서 강한 연결 때문에 래퍼런스 카운트가 줄어들지 않는다.
+- Coordinator에서 강한 연결 때문에 래퍼런스 카운트가 줄어들지 않는 경우??
     - 하지만 위 deinit으로 확인하는 과정에서 위의 Coordinator와 Controller가 정상적으로 해제 되는 것을 보았음.
     - RecordingViewCoordinator에 ViewController를 Strong 으로 갖는 부분을 Weak 으로 갖도록 변경해 보았으나 문제가 해결되지 않았음.
+    - 생각해보면 래퍼런스 카운트가 다 줄어들었기 때문에 deinit이 호출 됐겠지..
 
 <br/>
 
