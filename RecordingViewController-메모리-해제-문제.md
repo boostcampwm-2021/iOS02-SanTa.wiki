@@ -23,14 +23,14 @@
 
 <br/>
 
-### 추측1
+### 추측1: Coordinator 문제인가??
 - Coordinator에서 강한 연결 때문에 래퍼런스 카운트가 줄어들지 않는다.
     - 하지만 위 deinit으로 확인하는 과정에서 위의 Coordinator와 Controller가 정상적으로 해제 되는 것을 보았음.
     - RecordingViewCoordinator에 ViewController를 Strong 으로 갖는 부분을 Weak 으로 갖도록 변경해 보았으나 문제가 해결되지 않았음.
 
 <br/>
 
-### 추측2
+### 추측2: 강제 언래핑이나 배열 인덱스 접근 문제인가??
 
 > Thread 1: EXC_BAD_INSTRUCTION (code=EXC_I386_INVOP, subcode=0x0)
 - 이러한 경고문은 보통 강제 언래핑이나 배열에 없는 인덱스에 접근할 경우 나온다. 
@@ -39,7 +39,7 @@
 
 <br/>
 
-### 추측3
+### 추측3: 스레드 문제인가?? 어디서 문제가 됐지??
 [deinit 문제 참고 링크](https://niffic.se/2018/07/deinit-crashes-when-dispatchqueue-is-inactive-or-suspended/)
 - 구글링을 하던 도중 해당 링크를 발견함. deinit시에 DispatchQueue가 활성화 되어 있고 메모리를 해제하려는 인스턴스가 그것을 가지고 있을 때 크래쉬가 발생할 수도 있다는 이야기.
 - 해당 인스턴스는 측정을 표시하는 ViewController이기 때문에 Timer를 사용한다. 따라서 Timer가 제대로 해제되지 않는다면 문제가 발생할 수 있겠다고 생각됨.
