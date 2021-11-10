@@ -9,7 +9,13 @@
 
 ## 💻 기술
 
+<details>
+    <summary> 트러블 슈팅 </summary>
+
 - [트러블 슈팅](https://github.com/boostcampwm-2021/iOS02-SanTa/wiki/트러블-슈팅)
+- [RecordingViewController 메모리 해제 문제](https://github.com/boostcampwm-2021/iOS02-SanTa/wiki/RecordingViewController-%EB%A9%94%EB%AA%A8%EB%A6%AC-%ED%95%B4%EC%A0%9C-%EB%AC%B8%EC%A0%9C)
+
+</details>
 
 <details>
     <summary> 학습 </summary>
