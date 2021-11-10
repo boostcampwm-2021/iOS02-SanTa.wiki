@@ -102,8 +102,6 @@ func cancel() -> Records? {
     
     if !self.timerIsRunning {
         self.timer?.resume()
-    } else {
-        self.timer?.suspend()
     }
         
     self.timer?.cancel()
