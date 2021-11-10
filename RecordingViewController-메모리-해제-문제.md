@@ -1,5 +1,7 @@
 # RecordingViewController가 메모리에서 해제되지 않는 문제
 
+![](https://i.imgur.com/pKHdZyO.png)
+
 <br/>
 
 ## 시나리오
@@ -8,8 +10,6 @@
 2. 측정 기록 제목을 입력하는 Modal이 올라온다.
 3. 제목을 설정하고 입력 완료 버튼을 누른다.
 4. RecordingTitleViewController 와 RecordingViewController 가 dismiss 된 이후 크래시 발생.
-
-![](https://i.imgur.com/pKHdZyO.png)
 
 <br/>
 
