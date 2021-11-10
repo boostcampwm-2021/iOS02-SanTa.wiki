@@ -116,6 +116,7 @@ func cancel() -> Records? {
 <br/>
 
 - `private var timerIsRunning = false` 를 통해 현재 Timer의 상태를 저장한 뒤 저장한 상태에 맞게 timer를 한번 resume 후 timer에 nil을 할당 해 줌.
+- 또한, resume이나 suspend가 두번 연속으로 실행 되지 않도록 로직을 수정 함.
     - 결과적으로 timer는 크래쉬를 뱉지 않게 되었음.
 
 <br/>
