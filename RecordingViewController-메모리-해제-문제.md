@@ -9,6 +9,8 @@
 3. 제목을 설정하고 입력 완료 버튼을 누른다.
 4. RecordingTitleViewController 와 RecordingViewController 가 dismiss 된 이후 크래시 발생.
 
+![](https://i.imgur.com/pKHdZyO.png)
+
 <br/>
 
 ![](https://i.imgur.com/HjMs6jk.png)
