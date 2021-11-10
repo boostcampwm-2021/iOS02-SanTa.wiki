@@ -122,4 +122,4 @@ func cancel() -> Records? {
 ## 결론
 
 - RecordingViewController가 deinit 되지 않는 이유는 Timer가 nil을 할당 받지못했으므로 Timer가 메모리에 해제되지 못해 Timer를 가지고 있는 RecordingViewController가 메모리에서 해제 될 때 크래쉬를 뱉는 것이었음.
-- **DispatchQueue나 DispatchSourceTimer 등의 비동기 스레드를 사용할 때는 메모리 해제를 잘해주자..**
+- **DispatchQueue나 DispatchSourceTimer 등의 스레드를 사용할 때는 메모리 해제를 잘해주자..**
