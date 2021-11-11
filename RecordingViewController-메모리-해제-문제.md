@@ -1,5 +1,7 @@
 # RecordingViewController가 메모리에서 해제되지 않는 문제
 
+저자: S009_김민창
+
 ![](https://i.imgur.com/pKHdZyO.png)
 
 <br/>
