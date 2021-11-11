@@ -76,5 +76,5 @@
     <summary> 발표자료 </summary>
 
 - [2 주차]()
-- [3 주차]()
+- [3 주차](https://github.com/boostcampwm-2021/iOS02-SanTa/wiki/3%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C-%EC%9E%90%EB%A3%8C)
 </details>
