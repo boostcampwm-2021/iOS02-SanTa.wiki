@@ -75,7 +75,6 @@
 <details>
     <summary> 발표자료 </summary>
 
-- [1 주차]()
 - [2 주차]()
 - [3 주차]()
 </details>
