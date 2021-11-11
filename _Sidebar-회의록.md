@@ -76,6 +76,6 @@
     <summary> 발표자료 </summary>
 
 - [1 주차]()
-- [2 주차]()
+- [2 주차](https://www.icloud.com/keynote/08r1M1ea50iRgSK_TWydB5jZw)
 - [3 주차]()
 </details>
