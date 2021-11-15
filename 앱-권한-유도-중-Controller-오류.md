@@ -6,5 +6,5 @@
 3. 권한 설정을 위해 설정 페이지에 들어감
 4. 설정 후 다시 앱에 들어가면 측정 화면이 없어짐
 
-- UIApplication.shared.open 를 이용해 권한을 유도하고 권한을 바꾸면 Controller가 사라진다.
+- UIApplication.shared.open 를 이용해 권한을 유도하고 설정 화면으로 갔을 경우 백그라운드 Task가 동작하지 않고, Controller가 사라진다.
 - deinit의 print가 안뜨는 것을 보면 Controller는 살아 있는 것 같다.
