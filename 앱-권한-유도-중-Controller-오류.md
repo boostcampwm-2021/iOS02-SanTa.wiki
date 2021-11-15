@@ -8,3 +8,4 @@
 
 - UIApplication.shared.open 를 이용해 권한을 유도하고 설정 화면으로 갔을 경우 백그라운드 Task가 동작하지 않고, Controller가 사라진다.
 - deinit의 print가 안뜨는 것을 보면 Controller는 살아 있는 것 같다.
+- 올라의 경우 측정 중 Controller를 종료해도 측정이 멈출 뿐 Controller가 사라지지는 않는다.
