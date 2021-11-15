@@ -16,6 +16,7 @@
 - [Controller 메모리 해제 문제](https://github.com/boostcampwm-2021/iOS02-SanTa/wiki/RecordingViewController-%EB%A9%94%EB%AA%A8%EB%A6%AC-%ED%95%B4%EC%A0%9C-%EB%AC%B8%EC%A0%9C)
 - [Pull Request Strategy](https://github.com/boostcampwm-2021/iOS02-SanTa/wiki/Pull-Request-Strategy)
 - [산 목록 검색 문제](https://github.com/boostcampwm-2021/iOS02-SanTa/wiki/%EC%82%B0-%EB%AA%A9%EB%A1%9D-%EA%B2%80%EC%83%89)
+- [권한 유도 중 Controller 오류](https://github.com/boostcampwm-2021/iOS02-SanTa/wiki/%EC%95%B1-%EA%B6%8C%ED%95%9C-%EC%9C%A0%EB%8F%84-%EC%A4%91-Controller-%EC%98%A4%EB%A5%98)
 
 </details>
 
