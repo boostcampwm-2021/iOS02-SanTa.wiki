@@ -4,10 +4,15 @@
 <br/>
 
 ## 🧑🏻‍💻 개발자
+
+<div align="center">
+
 |S009 | S026 | S030 | S035 |
 |:-:|:-:|:-:|:-:|
 |<img width=120 src="https://i.imgur.com/dmEpnrI.jpg">|<img width=120 src="https://i.imgur.com/U79BYAq.jpg">|<img width=120 src="https://i.imgur.com/Zef44i8.png">|<img width=120 src="https://i.imgur.com/7mh5hDa.png">|
 |[김민창](https://github.com/MINRYUL)|[신재웅](https://github.com/sustainable-git)|[오창민](https://github.com/lou0124)|[윤지원](https://github.com/yjwyjwyjw)|
+
+</div>
 
 <br/>
 
@@ -23,6 +28,8 @@
 
 ## 🧚🏻‍♀️ 스크럼
 
+<div align="center">
+
 |일|월|화|수|목|금|토|회고|
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 ||[25](https://github.com/boostcampwm-2021/iOS02-SanTa/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-2021-10-26(%ED%99%94))|[26](https://github.com/boostcampwm-2021/iOS02-SanTa/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-2021-10-27(%EC%88%98))|[27](https://github.com/boostcampwm-2021/iOS02-SanTa/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-2021-10-28(%EB%AA%A9))|[28]()|[29]()|30|[회고](https://github.com/boostcampwm-2021/iOS02-SanTa/wiki/2021-10%EC%9B%94-29%EC%9D%BC(%EA%B8%88)-%ED%9A%8C%EA%B3%A0)|
@@ -32,9 +39,11 @@
 |[21]()|[22]()|[23]()|[24]()|[25]()|[26]()|[27]()|[회고]()|
 |[28]()|[29]()|[30]()|[1]()|[2]()|[3]()|[4]()|[회고]()|
 
-<br/>
+</div><br/>
 
 ## 🛠 회의
+
+<div align="center">
 
 |일|월|화|수|목|금|토|
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
@@ -45,4 +54,4 @@
 |[21]()|[22]()|[23]()|[24]()|[25]()|[26]()|[27]()|
 |[28]()|[29]()|[30]()|[1]()|[2]()|[3]()|[4]()|
 
-<br/>
+</div><br/>
