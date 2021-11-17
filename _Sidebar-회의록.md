@@ -71,6 +71,7 @@
 - [2021-11-11(목)](https://github.com/boostcampwm-2021/iOS02-SanTa/wiki/스크럼-2021-11-11(목))
 - [2021-11-15(월)](https://github.com/boostcampwm-2021/iOS02-SanTa/wiki/스크럼-2021-11-15(월))
 - [2021-11-16(화)](https://github.com/boostcampwm-2021/iOS02-SanTa/wiki/스크럼-2021-11-16(화))
+- [2021-11-17(수)](https://github.com/boostcampwm-2021/iOS02-SanTa/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-2021-11-17(%EC%88%98))
 
 </details>
 
