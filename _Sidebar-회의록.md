@@ -17,6 +17,7 @@
 - [Pull Request Strategy](https://github.com/boostcampwm-2021/iOS02-SanTa/wiki/Pull-Request-Strategy)
 - [산 목록 검색 문제](https://github.com/boostcampwm-2021/iOS02-SanTa/wiki/%EC%82%B0-%EB%AA%A9%EB%A1%9D-%EA%B2%80%EC%83%89)
 - [권한 유도 중 Controller 오류](https://github.com/boostcampwm-2021/iOS02-SanTa/wiki/%EC%95%B1-%EA%B6%8C%ED%95%9C-%EC%9C%A0%EB%8F%84-%EC%A4%91-Controller-%EC%98%A4%EB%A5%98)
+- [Sticky Header 버그 해결과정](https://github.com/boostcampwm-2021/iOS02-SanTa/wiki/Navigation-Bar와-Sticky-Header)
 
 </details>
 
