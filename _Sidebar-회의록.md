@@ -91,4 +91,5 @@
 
 - [2 주차](https://github.com/boostcampwm-2021/iOS02-SanTa/wiki/%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C-2%EC%A3%BC%EC%B0%A8)
 - [3 주차](https://github.com/boostcampwm-2021/iOS02-SanTa/wiki/3%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C-%EC%9E%90%EB%A3%8C)
+- [4 주차](https://github.com/boostcampwm-2021/iOS02-SanTa/wiki/4%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C-%EC%9E%90%EB%A3%8C)
 </details>
