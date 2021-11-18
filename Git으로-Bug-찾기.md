@@ -28,6 +28,8 @@
   - Git Bisect를 이용
   - 에러가 난 부분을 찾음!
  
+    - [[에러난 Pull Request - 452d96c]](https://github.com/boostcampwm-2021/iOS02-SanTa/pull/217/commits/452d96cece8f835e2fb4bb893a180266d754c25f)
+
 - 에러 해결하기
 
   - 변경된 코드를 되돌려 보거나 주석처리를 했지만, 에러 코드를 찾을 수 없었음
