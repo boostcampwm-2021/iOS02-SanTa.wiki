@@ -19,6 +19,7 @@
 - [권한 유도 중 Controller 오류](https://github.com/boostcampwm-2021/iOS02-SanTa/wiki/%EC%95%B1-%EA%B6%8C%ED%95%9C-%EC%9C%A0%EB%8F%84-%EC%A4%91-Controller-%EC%98%A4%EB%A5%98)
 - [Sticky Header 버그 해결과정](https://github.com/boostcampwm-2021/iOS02-SanTa/wiki/Navigation-Bar와-Sticky-Header)
 - [Git으로 Bug 찾기](https://github.com/boostcampwm-2021/iOS02-SanTa/wiki/Git으로-Bug-찾기)
+- [Delegate와 순환참조](https://github.com/boostcampwm-2021/iOS02-SanTa/wiki/Delegate와-순환참조)
 
 </details>
 
