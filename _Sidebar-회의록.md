@@ -60,6 +60,7 @@
 - [2021-11-22(월)](https://github.com/boostcampwm-2021/iOS02-SanTa/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-2021-11-22(%EC%9B%94))
 - [2021-11-23(화)](https://github.com/boostcampwm-2021/iOS02-SanTa/wiki/회의록-2021-11-23(화))
 - [2021-11-24(수)](https://github.com/boostcampwm-2021/iOS02-SanTa/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-2021-11-24(%EC%88%98))
+- [2021-11-25(목)](https://github.com/boostcampwm-2021/iOS02-SanTa/wiki/회의록-2021-11-25(목))
 
 </details>
 
