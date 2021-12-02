@@ -1,30 +1,7 @@
 # 🏔거리둔조🎅🏻
 **거리둔조의 산타 Wiki입니다.**
 
-<br/>
-
-## 🧑🏻‍💻 개발자
-
-<div align="center">
-
-|S009 | S026 | S030 | S035 |
-|:-:|:-:|:-:|:-:|
-|<img width=120 src="https://i.imgur.com/dmEpnrI.jpg">|<img width=120 src="https://i.imgur.com/U79BYAq.jpg">|<img width=120 src="https://i.imgur.com/Zef44i8.png">|<img width=120 src="https://i.imgur.com/7mh5hDa.png">|
-|[김민창](https://github.com/MINRYUL)|[신재웅](https://github.com/sustainable-git)|[오창민](https://github.com/lou0124)|[윤지원](https://github.com/yjwyjwyjw)|
-
-</div>
-
-<br/>
-
-## 📝 프로젝트 목표
-```
-1. 기존 올라 앱보다 더 많은 산 데이터를 제공
-2. 기존 올라 앱보다 뛰어난 접근성 제공
-3. CoreData, CoreLocation, CoreMotion, MapKit을 활용한 앱
-4. 외부 라이브러리에 대한 의존성이 없는 앱
-```
-
-<br/>
+<br>
 
 ## 🧚🏻‍♀️ 스크럼
 
